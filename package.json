@@ -6,8 +6,8 @@
   "scripts": {
     "dev": "vite",
     "test": "node --test tests/*.test.mjs",
-    "build": "vite build",
-    "postbuild": "node scripts/static-shell.mjs dist/index.html",
+    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr",
+    "postbuild": "node scripts/prerender.mjs dist",
     "lint": "eslint .",
     "preview": "vite preview"
   },
