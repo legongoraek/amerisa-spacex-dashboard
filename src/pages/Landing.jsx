@@ -12,6 +12,8 @@ import {
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import GitHubIcon from "@mui/icons-material/GitHub";
 
+import { FAQ, faqJsonLd } from "../data/faq";
+
 const GITHUB_URL = "https://github.com/legongoraek/amerisa-spacex-dashboard";
 
 const FEATURES = [
@@ -166,6 +168,35 @@ function Landing() {
             </Stack>
           </Paper>
         </Stack>
+
+        <Box component="section" aria-labelledby="faq-title" sx={{ pb: { xs: 6, md: 10 } }}>
+          <Typography
+            id="faq-title"
+            variant="h5"
+            component="h2"
+            sx={{ fontWeight: 800, mb: 2, color: "#111827" }}
+          >
+            Preguntas frecuentes
+          </Typography>
+          <Stack spacing={2}>
+            {FAQ.map(({ q, a }) => (
+              <Paper
+                key={q}
+                elevation={0}
+                sx={{ p: 2.5, borderRadius: "12px", border: "1px solid #e5e7eb" }}
+              >
+                <Typography component="h3" sx={{ fontWeight: 700, fontSize: 16, mb: 0.5 }}>
+                  {q}
+                </Typography>
+                <Typography sx={{ color: "#4b5563", fontSize: 15 }}>{a}</Typography>
+              </Paper>
+            ))}
+          </Stack>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: faqJsonLd() }}
+          />
+        </Box>
       </Container>
     </Box>
   );
