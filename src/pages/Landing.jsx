@@ -39,7 +39,7 @@ function Landing() {
             direction="row"
             sx={{ alignItems: "center", justifyContent: "space-between", py: 2 }}
           >
-            <Typography sx={{ fontWeight: 700, color: "#1877f2" }}>
+            <Typography sx={{ fontWeight: 700, color: "#1467d8" }}>
               Amerisa Logistics
             </Typography>
             <Stack direction="row" spacing={1.5}>
@@ -58,7 +58,7 @@ function Landing() {
                 variant="contained"
                 endIcon={<ArrowForwardIcon />}
                 sx={{
-                  backgroundColor: "#1877f2",
+                  backgroundColor: "#1467d8",
                   textTransform: "none",
                   borderRadius: "10px",
                   "&:hover": { backgroundColor: "#1565d8" },
@@ -82,7 +82,7 @@ function Landing() {
               label="Prueba técnica · Case study"
               sx={{
                 backgroundColor: "#e7f3ff",
-                color: "#1877f2",
+                color: "#1467d8",
                 fontWeight: 600,
                 mb: 2,
               }}
@@ -111,7 +111,7 @@ function Landing() {
                 size="large"
                 endIcon={<ArrowForwardIcon />}
                 sx={{
-                  backgroundColor: "#1877f2",
+                  backgroundColor: "#1467d8",
                   textTransform: "none",
                   borderRadius: "10px",
                   "&:hover": { backgroundColor: "#1565d8" },
@@ -143,6 +143,7 @@ function Landing() {
             sx={{
               flex: "0 0 340px",
               width: { xs: "100%", md: 340 },
+              boxSizing: "border-box",
               p: 3,
               borderRadius: "16px",
               border: "1px solid #e5e7eb",

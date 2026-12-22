@@ -74,8 +74,8 @@ const LaunchTable = ({
             onClick={() => generateLaunchesPdf(selectedLaunches)}
             sx={{
               textTransform: "none",
-              backgroundColor: "#1877f2",
-              "&:hover": { backgroundColor: "#166fe5" },
+              backgroundColor: "#1467d8",
+              "&:hover": { backgroundColor: "#0f5fcc" },
               "&.Mui-disabled": {
                 backgroundColor: "#e4e6eb",
                 color: "#bcc0c4",
@@ -105,9 +105,9 @@ const LaunchTable = ({
                     indeterminate={!allVisibleSelected && someVisibleSelected}
                     onChange={toggleSelectAllLaunches}
                     sx={{
-                      color: "#1877f2",
-                      "&.Mui-checked": { color: "#1877f2" },
-                      "&.MuiCheckbox-indeterminate": { color: "#1877f2" },
+                      color: "#1467d8",
+                      "&.Mui-checked": { color: "#1467d8" },
+                      "&.MuiCheckbox-indeterminate": { color: "#1467d8" },
                     }}
                   />
                 </TableCell>
@@ -153,8 +153,8 @@ const LaunchTable = ({
                       checked={selectedLaunchIds.includes(launch.id)}
                       onChange={() => toggleLaunchSelection(launch.id)}
                       sx={{
-                        color: "#1877f2",
-                        "&.Mui-checked": { color: "#1877f2" },
+                        color: "#1467d8",
+                        "&.Mui-checked": { color: "#1467d8" },
                       }}
                     />
                   </TableCell>
@@ -192,10 +192,10 @@ const LaunchTable = ({
                             }
                           : {
                               textTransform: "none",
-                              color: "#1877f2",
-                              borderColor: "#1877f2",
+                              color: "#1467d8",
+                              borderColor: "#1467d8",
                               "&:hover": {
-                                borderColor: "#166fe5",
+                                borderColor: "#0f5fcc",
                                 backgroundColor: "rgba(24, 119, 242, 0.08)",
                               },
                             }

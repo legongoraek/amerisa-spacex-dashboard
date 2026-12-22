@@ -51,7 +51,7 @@ const LaunchDetail = ({ selectedLaunch, onClose, formatDate }) => {
       >
         <Typography
           variant="overline"
-          sx={{ color: "#1877f2", fontWeight: 700, letterSpacing: "1px" }}
+          sx={{ color: "#1467d8", fontWeight: 700, letterSpacing: "1px" }}
         >
           Detalle del lanzamiento
         </Typography>
@@ -63,8 +63,8 @@ const LaunchDetail = ({ selectedLaunch, onClose, formatDate }) => {
             onClick={() => generateLaunchesPdf([selectedLaunch])}
             sx={{
               textTransform: "none",
-              backgroundColor: "#1877f2",
-              "&:hover": { backgroundColor: "#166fe5" },
+              backgroundColor: "#1467d8",
+              "&:hover": { backgroundColor: "#0f5fcc" },
             }}
           >
             Exportar PDF
@@ -168,7 +168,7 @@ const LaunchDetail = ({ selectedLaunch, onClose, formatDate }) => {
 
       <Typography
         variant="overline"
-        sx={{ color: "#1877f2", fontWeight: 700, letterSpacing: "1px" }}
+        sx={{ color: "#1467d8", fontWeight: 700, letterSpacing: "1px" }}
       >
         Ubicación del lanzamiento
       </Typography>

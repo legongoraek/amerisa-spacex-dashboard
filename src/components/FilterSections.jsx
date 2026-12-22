@@ -145,15 +145,15 @@ const FilterSections = ({
           startIcon={<RefreshIcon />}
           onClick={handleClearFilters}
           sx={{
-            color: "#1877f2",
-            borderColor: "#1877f2",
+            color: "#1467d8",
+            borderColor: "#1467d8",
             textTransform: "none",
             minWidth: { xs: "100%", sm: "auto" },
             height: 40,
             "&:hover": {
-              borderColor: "#166fe5",
+              borderColor: "#0f5fcc",
               backgroundColor: "rgba(24, 119, 242, 0.08)",
-              color: "#166fe5",
+              color: "#0f5fcc",
             },
           }}
         >
