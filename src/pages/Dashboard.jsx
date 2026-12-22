@@ -142,7 +142,7 @@ function Dashboard() {
         <Paper
           elevation={0}
           sx={{
-            backgroundColor: "#1877f2",
+            backgroundColor: "#1467d8",
             color: "#ffffff",
             p: 4,
             borderRadius: "16px",
@@ -189,13 +189,13 @@ function Dashboard() {
               width: "100%",
               minWidth: 0,
               backgroundColor: "#e7f3ff",
-              color: "#1877f2",
+              color: "#1467d8",
               p: 2,
               borderRadius: "12px",
               mb: 2.5,
             }}
           >
-            <CircularProgress size={18} sx={{ color: "#1877f2" }} />
+            <CircularProgress size={18} sx={{ color: "#1467d8" }} />
             <Typography sx={{ fontWeight: 600 }}>
               Cargando información desde SpaceX...
             </Typography>
